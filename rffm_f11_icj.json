@@ -508,7 +508,7 @@
               "nombre": "C.D. GALAPAGAR 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011078749_Escudo_CDG.png?nova=1",
               "posicion": "13",
-              "puntos": "10"
+              "puntos": "11"
             },
             {
               "codigo_equipo": "8943964",
@@ -543,7 +543,7 @@
               "nombre": "C.D. LOS YEBENES-SAN BRUNO 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014265876_YEBENES.png?nova=1",
               "posicion": "18",
-              "puntos": "2"
+              "puntos": "3"
             }
           ]
         },
@@ -735,16 +735,16 @@
               "puntos": "20"
             },
             {
-              "codigo_equipo": "3327",
-              "nombre": "C.D. PUERTA DE MADRID 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011026874_escudo_puerta_sin_fondo.png?nova=1",
-              "posicion": "7",
-              "puntos": "19"
-            },
-            {
               "codigo_equipo": "6819322",
               "nombre": "C.D.E. F.P.A. LAS ROZAS 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267362_FPA_Las_Rozas.png?nova=1",
+              "posicion": "7",
+              "puntos": "20"
+            },
+            {
+              "codigo_equipo": "3327",
+              "nombre": "C.D. PUERTA DE MADRID 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011026874_escudo_puerta_sin_fondo.png?nova=1",
               "posicion": "8",
               "puntos": "18"
             },
@@ -781,7 +781,7 @@
               "nombre": "C.D. NUEVO BOADILLA 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014265980_nuevo_boadilla.png?nova=1",
               "posicion": "13",
-              "puntos": "11"
+              "puntos": "12"
             },
             {
               "codigo_equipo": "2729285",
@@ -816,7 +816,7 @@
               "nombre": "CDE NUEVO VILLANUEVA DEL PARDILLO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012183465_ESCUDO_CDE.jpeg?nova=1",
               "posicion": "18",
-              "puntos": "4"
+              "puntos": "5"
             }
           ]
         },
@@ -940,7 +940,7 @@
             {
               "codigo_equipo": "2303",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "17",
               "puntos": "9"
             },
@@ -973,16 +973,16 @@
               "puntos": "25"
             },
             {
-              "codigo_equipo": "140",
-              "nombre": "C.D. BARAJAS 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO BARAJAS.jpg?nova=1",
-              "posicion": "3",
-              "puntos": "22"
-            },
-            {
               "codigo_equipo": "13532476",
               "nombre": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010910581_escudoSD-66px.png?nova=1",
+              "posicion": "3",
+              "puntos": "25"
+            },
+            {
+              "codigo_equipo": "140",
+              "nombre": "C.D. BARAJAS 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO BARAJAS.jpg?nova=1",
               "posicion": "4",
               "puntos": "22"
             },
@@ -1267,16 +1267,16 @@
               "puntos": "25"
             },
             {
-              "codigo_equipo": "6818907",
-              "nombre": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg?nova=1",
-              "posicion": "7",
-              "puntos": "21"
-            },
-            {
               "codigo_equipo": "1759",
               "nombre": "E.D.M. SAN BLAS 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg?nova=1",
+              "posicion": "7",
+              "puntos": "24"
+            },
+            {
+              "codigo_equipo": "6818907",
+              "nombre": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg?nova=1",
               "posicion": "8",
               "puntos": "21"
             },
@@ -2160,7 +2160,7 @@
               "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011732556_IMG_20240719_WA0028.jpg?nova=1",
               "posicion": "1",
-              "puntos": "28"
+              "puntos": "29"
             },
             {
               "codigo_equipo": "13563951",
@@ -2216,7 +2216,7 @@
               "nombre": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010910581_escudoSD-66px.png?nova=1",
               "posicion": "9",
-              "puntos": "19"
+              "puntos": "20"
             },
             {
               "codigo_equipo": "2031",
@@ -2247,18 +2247,18 @@
               "puntos": "10"
             },
             {
-              "codigo_equipo": "7191987",
-              "nombre": "U.D. SAN SEBASTIAN DE LOS REYES S.A.D. 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000079443_descarga_(12).jpg?nova=1",
-              "posicion": "14",
-              "puntos": "9"
-            },
-            {
               "codigo_equipo": "24016238",
               "nombre": "ATLETICO CHOPERA ALCOBENDAS 04 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345720_chopera.png?nova=1",
+              "posicion": "14",
+              "puntos": "10"
+            },
+            {
+              "codigo_equipo": "7191987",
+              "nombre": "U.D. SAN SEBASTIAN DE LOS REYES S.A.D. 'D'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000079443_descarga_(12).jpg?nova=1",
               "posicion": "15",
-              "puntos": "7"
+              "puntos": "9"
             },
             {
               "codigo_equipo": "197",
@@ -2338,32 +2338,32 @@
               "puntos": "20"
             },
             {
+              "codigo_equipo": "3352607",
+              "nombre": "C.D. TRIVEMA NAVAL 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258343_trivema.png?nova=1",
+              "posicion": "8",
+              "puntos": "18"
+            },
+            {
               "codigo_equipo": "3364433",
               "nombre": "C.D.B BASE",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011897207_CD_Base.png?nova=1",
-              "posicion": "8",
+              "posicion": "9",
               "puntos": "17"
             },
             {
               "codigo_equipo": "15280446",
               "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'E'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011732556_IMG_20240719_WA0028.jpg?nova=1",
-              "posicion": "9",
+              "posicion": "10",
               "puntos": "17"
             },
             {
               "codigo_equipo": "375866",
               "nombre": "C.D. CHAMARTIN VERGARA - ALCOBENDAS 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011170683_2022_05_09_Logo_CHV995.jpeg?nova=1",
-              "posicion": "10",
-              "puntos": "16"
-            },
-            {
-              "codigo_equipo": "3352607",
-              "nombre": "C.D. TRIVEMA NAVAL 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258343_trivema.png?nova=1",
               "posicion": "11",
-              "puntos": "15"
+              "puntos": "16"
             },
             {
               "codigo_equipo": "15294000",
@@ -2471,53 +2471,53 @@
               "puntos": "20"
             },
             {
+              "codigo_equipo": "4932225",
+              "nombre": "S.A.D. ESPARTALES SUR 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011255480_S.A.D._A.V._ESPARTALES_SUR.png?nova=1",
+              "posicion": "8",
+              "puntos": "18"
+            },
+            {
               "codigo_equipo": "2272047",
               "nombre": "CLUB CIUDAD HENARES 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258349_CLUB_CIUDAD_HENARES.png?nova=1",
-              "posicion": "8",
+              "posicion": "9",
               "puntos": "17"
             },
             {
               "codigo_equipo": "1031301",
               "nombre": "A.D. JUVENTUD TORREJON 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000001111_3284_AD_Juventud_de_Torrejon.jpg?nova=1",
-              "posicion": "9",
+              "posicion": "10",
               "puntos": "17"
             },
             {
               "codigo_equipo": "1113",
               "nombre": "A.D. NAYA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011707116_escudo_naya.jpg?nova=1",
-              "posicion": "10",
+              "posicion": "11",
               "puntos": "16"
             },
             {
               "codigo_equipo": "17134046",
               "nombre": "A.D. LA PLATA-TR82 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014276356_la_plata.png?nova=1",
-              "posicion": "11",
-              "puntos": "16"
-            },
-            {
-              "codigo_equipo": "4932225",
-              "nombre": "S.A.D. ESPARTALES SUR 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011255480_S.A.D._A.V._ESPARTALES_SUR.png?nova=1",
               "posicion": "12",
-              "puntos": "15"
-            },
-            {
-              "codigo_equipo": "4941912",
-              "nombre": "ATLETICO LA GARENA",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000049097_ESCUDO atletico la garena.jpg?nova=1",
-              "posicion": "13",
-              "puntos": "12"
+              "puntos": "16"
             },
             {
               "codigo_equipo": "334219",
               "nombre": "A.D. HENARES D.IV 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014257882_henares.jpg?nova=1",
+              "posicion": "13",
+              "puntos": "13"
+            },
+            {
+              "codigo_equipo": "4941912",
+              "nombre": "ATLETICO LA GARENA",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000049097_ESCUDO atletico la garena.jpg?nova=1",
               "posicion": "14",
-              "puntos": "10"
+              "puntos": "12"
             },
             {
               "codigo_equipo": "1031398",
@@ -2641,7 +2641,7 @@
             {
               "codigo_equipo": "680076",
               "nombre": "CLUB SAN JOSE DEL PARQUE 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012252347_escudo_nuevo_del_club.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png?nova=1",
               "posicion": "13",
               "puntos": "12"
             },
@@ -2697,7 +2697,7 @@
             {
               "codigo_equipo": "351989",
               "nombre": "CLUB SAN JOSE DEL PARQUE 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012252347_escudo_nuevo_del_club.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png?nova=1",
               "posicion": "2",
               "puntos": "34"
             },
@@ -2961,25 +2961,25 @@
               "puntos": "29"
             },
             {
+              "codigo_equipo": "973",
+              "nombre": "ESC.F. JUVENTUD MADRID 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345714_juventud.png?nova=1",
+              "posicion": "2",
+              "puntos": "25"
+            },
+            {
               "codigo_equipo": "87",
               "nombre": "C.D. COLONIA MOSCARDO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011589039_MOSCARDO.png?nova=1",
-              "posicion": "2",
+              "posicion": "3",
               "puntos": "23"
             },
             {
               "codigo_equipo": "1031374",
               "nombre": "ESC. FUT. EL OLIVO DE COSLADA 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011108074_olivo.jpg?nova=1",
-              "posicion": "3",
-              "puntos": "23"
-            },
-            {
-              "codigo_equipo": "973",
-              "nombre": "ESC.F. JUVENTUD MADRID 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345714_juventud.png?nova=1",
               "posicion": "4",
-              "puntos": "22"
+              "puntos": "23"
             },
             {
               "codigo_equipo": "232",
@@ -3262,25 +3262,25 @@
               "puntos": "24"
             },
             {
+              "codigo_equipo": "6970626",
+              "nombre": "REAL ARANJUEZ C.F. 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011872721_escudo_raranjuez.jpg?nova=1",
+              "posicion": "7",
+              "puntos": "24"
+            },
+            {
               "codigo_equipo": "334221",
               "nombre": "NUEVO PINTO C.F. 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011725872_Escudo_NPCF.png?nova=1",
-              "posicion": "7",
+              "posicion": "8",
               "puntos": "23"
             },
             {
               "codigo_equipo": "777",
               "nombre": "C.D. COLMENAR DE OREJA",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012186221_ESCUDO.png?nova=1",
-              "posicion": "8",
-              "puntos": "23"
-            },
-            {
-              "codigo_equipo": "6970626",
-              "nombre": "REAL ARANJUEZ C.F. 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011872721_escudo_raranjuez.jpg?nova=1",
               "posicion": "9",
-              "puntos": "21"
+              "puntos": "23"
             },
             {
               "codigo_equipo": "1037",
@@ -3409,18 +3409,18 @@
               "puntos": "19"
             },
             {
-              "codigo_equipo": "334231",
-              "nombre": "C.D. MUNICIPAL ARROYOMOLINOS 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000001014_4484_CF_CMD_Arroyomolinos.jpg?nova=1",
-              "posicion": "11",
-              "puntos": "16"
-            },
-            {
               "codigo_equipo": "13564496",
               "nombre": "LA MUTUAL JUAN XXIII 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000055266_ESCUDO_MUTUAL.jpg?nova=1",
+              "posicion": "11",
+              "puntos": "17"
+            },
+            {
+              "codigo_equipo": "334231",
+              "nombre": "C.D. MUNICIPAL ARROYOMOLINOS 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000001014_4484_CF_CMD_Arroyomolinos.jpg?nova=1",
               "posicion": "12",
-              "puntos": "14"
+              "puntos": "16"
             },
             {
               "codigo_equipo": "1527",
@@ -3801,25 +3801,25 @@
               "puntos": "19"
             },
             {
-              "codigo_equipo": "3352033",
-              "nombre": "REAL C.D. CARABANCHEL 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345659_RCD_Carabanchel.png?nova=1",
+              "codigo_equipo": "13613754",
+              "nombre": "S.A.D. FUNDACION C.D. LEGANES 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png?nova=1",
               "posicion": "10",
               "puntos": "16"
             },
             {
-              "codigo_equipo": "13613754",
-              "nombre": "S.A.D. FUNDACION C.D. LEGANES 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png?nova=1",
+              "codigo_equipo": "3352033",
+              "nombre": "REAL C.D. CARABANCHEL 'D'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345659_RCD_Carabanchel.png?nova=1",
               "posicion": "11",
-              "puntos": "15"
+              "puntos": "16"
             },
             {
               "codigo_equipo": "1031983",
               "nombre": "A.D. PIQUEÑAS 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011741396_escudo_pique__as_con_coloresDEFINITIVO_2.jpg?nova=1",
               "posicion": "12",
-              "puntos": "13"
+              "puntos": "14"
             },
             {
               "codigo_equipo": "804",
@@ -3927,30 +3927,30 @@
               "puntos": "18"
             },
             {
-              "codigo_equipo": "4922547",
-              "nombre": "C.D. LIBERTAD ALCORCON 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000077839_escudo_150x150.jpg?nova=1",
+              "codigo_equipo": "7297574",
+              "nombre": "C.D. MADRID SUR LATINA 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011747530_IMG_2764.png?nova=1",
               "posicion": "9",
               "puntos": "17"
             },
             {
-              "codigo_equipo": "7297574",
-              "nombre": "C.D. MADRID SUR LATINA 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011747530_IMG_2764.png?nova=1",
+              "codigo_equipo": "4922547",
+              "nombre": "C.D. LIBERTAD ALCORCON 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000077839_escudo_150x150.jpg?nova=1",
               "posicion": "10",
-              "puntos": "14"
-            },
-            {
-              "codigo_equipo": "1032379",
-              "nombre": "C.D. MOSTOLES U.R.J.C. 'F'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258108_ESCUDO_CD_M_STOLES.png?nova=1",
-              "posicion": "11",
-              "puntos": "14"
+              "puntos": "17"
             },
             {
               "codigo_equipo": "652",
               "nombre": "A.D. PIQUEÑAS 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011741396_escudo_pique__as_con_coloresDEFINITIVO_2.jpg?nova=1",
+              "posicion": "11",
+              "puntos": "17"
+            },
+            {
+              "codigo_equipo": "1032379",
+              "nombre": "C.D. MOSTOLES U.R.J.C. 'F'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258108_ESCUDO_CD_M_STOLES.png?nova=1",
               "posicion": "12",
               "puntos": "14"
             },
@@ -3976,16 +3976,16 @@
               "puntos": "4"
             },
             {
-              "codigo_equipo": "15291940",
-              "nombre": "ESCUELA MUNICIPAL DE FUTBOL CHAPINERIA",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011097629_ESCUDO_E.M._F._CHAPINERIA.jpg?nova=1",
+              "codigo_equipo": "4911422",
+              "nombre": "ATLETICO VALDEIGLESIAS 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012140789_Escudo_At._Valdeiglesias__1_.png?nova=1",
               "posicion": "16",
               "puntos": "3"
             },
             {
-              "codigo_equipo": "4911422",
-              "nombre": "ATLETICO VALDEIGLESIAS 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012140789_Escudo_At._Valdeiglesias__1_.png?nova=1",
+              "codigo_equipo": "15291940",
+              "nombre": "ESCUELA MUNICIPAL DE FUTBOL CHAPINERIA",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011097629_ESCUDO_E.M._F._CHAPINERIA.jpg?nova=1",
               "posicion": "17",
               "puntos": "3"
             }
@@ -4363,7 +4363,7 @@
             {
               "codigo_equipo": "24012276",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "6",
               "puntos": "11"
             },
@@ -4456,7 +4456,7 @@
               "nombre": "ATLETICO CHOPERA ALCOBENDAS 04 'E'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345720_chopera.png?nova=1",
               "posicion": "6",
-              "puntos": "21"
+              "puntos": "24"
             },
             {
               "codigo_equipo": "12232246",
@@ -5222,18 +5222,18 @@
               "puntos": "12"
             },
             {
-              "codigo_equipo": "21695579",
-              "nombre": "CDE ACADEMIA FENIX - VALLECAS 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014268867_acemia_fenix.png?nova=1",
-              "posicion": "8",
-              "puntos": "9"
-            },
-            {
               "codigo_equipo": "24026706",
               "nombre": "C.D.E. DE FUTBOL INTER VICTORIA",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267525_INTER_VICTORIA.png?nova=1",
+              "posicion": "8",
+              "puntos": "10"
+            },
+            {
+              "codigo_equipo": "21695579",
+              "nombre": "CDE ACADEMIA FENIX - VALLECAS 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014268867_acemia_fenix.png?nova=1",
               "posicion": "9",
-              "puntos": "7"
+              "puntos": "9"
             },
             {
               "codigo_equipo": "15293191",
@@ -5327,18 +5327,18 @@
               "puntos": "13"
             },
             {
-              "codigo_equipo": "26719936",
-              "nombre": "SAD SPAIN FOOTBALL ACADEMY FC",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012175523_IMG_3302.png?nova=1",
-              "posicion": "8",
-              "puntos": "12"
-            },
-            {
               "codigo_equipo": "680085",
               "nombre": "C.D. ALZOLA - HALCONES 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg?nova=1",
+              "posicion": "8",
+              "puntos": "13"
+            },
+            {
+              "codigo_equipo": "26719936",
+              "nombre": "SAD SPAIN FOOTBALL ACADEMY FC",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012175523_IMG_3302.png?nova=1",
               "posicion": "9",
-              "puntos": "10"
+              "puntos": "12"
             },
             {
               "codigo_equipo": "17130686",
@@ -5432,25 +5432,25 @@
               "puntos": "16"
             },
             {
+              "codigo_equipo": "26693111",
+              "nombre": "A.D.C.R. LEMANS 'D'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011678830_WhatsApp_Image_2024_02_23_at_12.01.38_transformed__1_.jpeg?nova=1",
+              "posicion": "7",
+              "puntos": "16"
+            },
+            {
               "codigo_equipo": "12232027",
               "nombre": "A.D. EL NORTE",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000097251_ESCUDO_NORTE-01_jpg.jpg?nova=1",
-              "posicion": "7",
+              "posicion": "8",
               "puntos": "16"
             },
             {
               "codigo_equipo": "24235764",
               "nombre": "CDB UNION DEPORTIVA ARGANZUELA 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014268810_arganzuela.png?nova=1",
-              "posicion": "8",
-              "puntos": "15"
-            },
-            {
-              "codigo_equipo": "26693111",
-              "nombre": "A.D.C.R. LEMANS 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011678830_WhatsApp_Image_2024_02_23_at_12.01.38_transformed__1_.jpeg?nova=1",
               "posicion": "9",
-              "puntos": "13"
+              "puntos": "15"
             },
             {
               "codigo_equipo": "21425697",
@@ -5737,7 +5737,7 @@
               "nombre": "CULTURAL DEPORTIVA MIRAFLOR 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010886336_escudo_miraflor.jpg?nova=1",
               "posicion": "4",
-              "puntos": "16"
+              "puntos": "19"
             },
             {
               "codigo_equipo": "17130350",
@@ -5894,16 +5894,16 @@
               "puntos": "10"
             },
             {
-              "codigo_equipo": "24026528",
-              "nombre": "C.D. A.V. ZARZAQUEMADA",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014276202_4908.png?nova=1",
-              "posicion": "11",
-              "puntos": "7"
-            },
-            {
               "codigo_equipo": "680100",
               "nombre": "C.D. PARQUE VERDE",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011123661_2029_PV.jpg?nova=1",
+              "posicion": "11",
+              "puntos": "8"
+            },
+            {
+              "codigo_equipo": "24026528",
+              "nombre": "C.D. A.V. ZARZAQUEMADA",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014276202_4908.png?nova=1",
               "posicion": "12",
               "puntos": "7"
             },
@@ -5912,7 +5912,7 @@
               "nombre": "A.D.C. BRUNETE 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011877017_ESCUDO_BRUNETEJPG1.jpg?nova=1",
               "posicion": "13",
-              "puntos": "4"
+              "puntos": "5"
             },
             {
               "codigo_equipo": "15292068",
@@ -6244,25 +6244,25 @@
           "delegacion": "CENTRAL R.F.F.M.",
           "equipos": [
             {
+              "codigo_equipo": "24014388",
+              "nombre": "CANTERA F.C.",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000055291_ESCUDO_BUENO.jpg?nova=1",
+              "posicion": "1",
+              "puntos": "21"
+            },
+            {
               "codigo_equipo": "26892301",
               "nombre": "C.D. VIRGEN DE MIRASIERRA 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012176023_Logo_CD_azul.png?nova=1",
-              "posicion": "1",
+              "posicion": "2",
               "puntos": "21"
             },
             {
               "codigo_equipo": "10652294",
               "nombre": "C.D. BETIS SAN ISIDRO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258082_Betis_San_Isidro_escudo.png?nova=1",
-              "posicion": "2",
-              "puntos": "19"
-            },
-            {
-              "codigo_equipo": "24014388",
-              "nombre": "CANTERA F.C.",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000055291_ESCUDO_BUENO.jpg?nova=1",
               "posicion": "3",
-              "puntos": "18"
+              "puntos": "19"
             },
             {
               "codigo_equipo": "17130715",
@@ -6318,7 +6318,7 @@
               "nombre": "C.D.E. VILLA SAN ISIDRO",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012097701_ESCUDO_2.png?nova=1",
               "posicion": "11",
-              "puntos": "5"
+              "puntos": "8"
             },
             {
               "codigo_equipo": "26734471",
@@ -6360,14 +6360,14 @@
               "nombre": "CLUB ATLETICO DE MADRID S.A.D. 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345663_XtrpSffKkn_ESCUDO_ATM_24_WEB2.png?nova=1",
               "posicion": "1",
-              "puntos": "24"
+              "puntos": "27"
             },
             {
               "codigo_equipo": "7",
               "nombre": "REAL MADRID C.F. 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011704853_REAL_MADRID.PNG?nova=1",
               "posicion": "2",
-              "puntos": "21"
+              "puntos": "22"
             },
             {
               "codigo_equipo": "62",
@@ -6398,11 +6398,11 @@
               "puntos": "14"
             },
             {
-              "codigo_equipo": "680102",
-              "nombre": "ATLETICO CHOPERA ALCOBENDAS 04 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345720_chopera.png?nova=1",
+              "codigo_equipo": "286",
+              "nombre": "A.D. ALCORCON S.A.D. 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010867312_ESCUDO_FED.jpg?nova=1",
               "posicion": "7",
-              "puntos": "13"
+              "puntos": "14"
             },
             {
               "codigo_equipo": "8972474",
@@ -6412,9 +6412,9 @@
               "puntos": "13"
             },
             {
-              "codigo_equipo": "286",
-              "nombre": "A.D. ALCORCON S.A.D. 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010867312_ESCUDO_FED.jpg?nova=1",
+              "codigo_equipo": "680102",
+              "nombre": "ATLETICO CHOPERA ALCOBENDAS 04 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345720_chopera.png?nova=1",
               "posicion": "9",
               "puntos": "13"
             },
@@ -6552,25 +6552,25 @@
               "puntos": "10"
             },
             {
+              "codigo_equipo": "6819545",
+              "nombre": "C.D.E. F.P.A. LAS ROZAS 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267362_FPA_Las_Rozas.png?nova=1",
+              "posicion": "11",
+              "puntos": "10"
+            },
+            {
               "codigo_equipo": "442",
               "nombre": "C.D. GALAPAGAR 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011078749_Escudo_CDG.png?nova=1",
-              "posicion": "11",
+              "posicion": "12",
               "puntos": "9"
             },
             {
               "codigo_equipo": "466643",
               "nombre": "C.F. RAYO MAJADAHONDA SAD 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011006925_ESCUDO_RAYO_BUENO.png?nova=1",
-              "posicion": "12",
-              "puntos": "8"
-            },
-            {
-              "codigo_equipo": "6819545",
-              "nombre": "C.D.E. F.P.A. LAS ROZAS 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267362_FPA_Las_Rozas.png?nova=1",
               "posicion": "13",
-              "puntos": "7"
+              "puntos": "8"
             },
             {
               "codigo_equipo": "2368",
@@ -6727,23 +6727,23 @@
           "delegacion": "CENTRAL R.F.F.M.",
           "equipos": [
             {
+              "codigo_equipo": "846517",
+              "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011732556_IMG_20240719_WA0028.jpg?nova=1",
+              "posicion": "1",
+              "puntos": "26"
+            },
+            {
               "codigo_equipo": "1314",
               "nombre": "JUVENTUD SANSE 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011038704_LOGO_PEQUEN_O__JS.jpg?nova=1",
-              "posicion": "1",
+              "posicion": "2",
               "puntos": "25"
             },
             {
               "codigo_equipo": "1599",
               "nombre": "A.D. UNION ADARVE 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012184056_Escudo_Uni__n_Adarve.jpg?nova=1",
-              "posicion": "2",
-              "puntos": "25"
-            },
-            {
-              "codigo_equipo": "846517",
-              "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011732556_IMG_20240719_WA0028.jpg?nova=1",
               "posicion": "3",
               "puntos": "25"
             },
@@ -6804,23 +6804,23 @@
               "puntos": "10"
             },
             {
+              "codigo_equipo": "466613",
+              "nombre": "C.D.E. ACADEMIA DE FUTBOL ALCOBENDAS 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011013437_logo_25_aniversario_peque_o.png?nova=1",
+              "posicion": "12",
+              "puntos": "8"
+            },
+            {
               "codigo_equipo": "8963337",
               "nombre": "U.D. LAS MATAS C.F. 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267379_UD_LAS_MATAS_CF.png?nova=1",
-              "posicion": "12",
+              "posicion": "13",
               "puntos": "8"
             },
             {
               "codigo_equipo": "411",
               "nombre": "U.D. SAN SEBASTIAN DE LOS REYES S.A.D. 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000079443_descarga_(12).jpg?nova=1",
-              "posicion": "13",
-              "puntos": "7"
-            },
-            {
-              "codigo_equipo": "466613",
-              "nombre": "C.D.E. ACADEMIA DE FUTBOL ALCOBENDAS 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011013437_logo_25_aniversario_peque_o.png?nova=1",
               "posicion": "14",
               "puntos": "7"
             },
@@ -7387,7 +7387,7 @@
             {
               "codigo_equipo": "304655",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "9",
               "puntos": "15"
             },
@@ -8575,23 +8575,23 @@
               "puntos": "15"
             },
             {
+              "codigo_equipo": "12234706",
+              "nombre": "C.D. RUPE SAHAGUN 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011030432_rupe.jpg?nova=1",
+              "posicion": "10",
+              "puntos": "13"
+            },
+            {
               "codigo_equipo": "364579",
               "nombre": "A.D. UNION ADARVE 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012184056_Escudo_Uni__n_Adarve.jpg?nova=1",
-              "posicion": "10",
+              "posicion": "11",
               "puntos": "11"
             },
             {
               "codigo_equipo": "13571011",
               "nombre": "JUVENTUD SANSE 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011038704_LOGO_PEQUEN_O__JS.jpg?nova=1",
-              "posicion": "11",
-              "puntos": "10"
-            },
-            {
-              "codigo_equipo": "12234706",
-              "nombre": "C.D. RUPE SAHAGUN 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011030432_rupe.jpg?nova=1",
               "posicion": "12",
               "puntos": "10"
             },
@@ -8682,7 +8682,7 @@
             {
               "codigo_equipo": "1967",
               "nombre": "CLUB SAN JOSE DEL PARQUE 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012252347_escudo_nuevo_del_club.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png?nova=1",
               "posicion": "8",
               "puntos": "14"
             },
@@ -8876,30 +8876,30 @@
               "puntos": "25"
             },
             {
-              "codigo_equipo": "526461",
-              "nombre": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg?nova=1",
+              "codigo_equipo": "300242",
+              "nombre": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000665_3596-esc.fut. rivas.jpg?nova=1",
               "posicion": "2",
               "puntos": "22"
             },
             {
-              "codigo_equipo": "300242",
-              "nombre": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000665_3596-esc.fut. rivas.jpg?nova=1",
+              "codigo_equipo": "526461",
+              "nombre": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg?nova=1",
               "posicion": "3",
+              "puntos": "22"
+            },
+            {
+              "codigo_equipo": "593",
+              "nombre": "U.D. VELILLA 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg?nova=1",
+              "posicion": "4",
               "puntos": "22"
             },
             {
               "codigo_equipo": "9854065",
               "nombre": "RIVAS FUTBOL CLUB 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000098133_escudo-rivas-fc.png?nova=1",
-              "posicion": "4",
-              "puntos": "19"
-            },
-            {
-              "codigo_equipo": "593",
-              "nombre": "U.D. VELILLA 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg?nova=1",
               "posicion": "5",
               "puntos": "19"
             },
@@ -9002,25 +9002,25 @@
               "puntos": "22"
             },
             {
+              "codigo_equipo": "4948558",
+              "nombre": "C.D. ESCUELA BREOGAN 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014268636_breogan.png?nova=1",
+              "posicion": "3",
+              "puntos": "21"
+            },
+            {
               "codigo_equipo": "17152604",
               "nombre": "C.D.E INNOVA MORATALAZ 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011584923_LOGO_INNOVA_AMPLI.png?nova=1",
-              "posicion": "3",
+              "posicion": "4",
               "puntos": "21"
             },
             {
               "codigo_equipo": "6817160",
               "nombre": "C.D. UNION VALDEBERNARDO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png?nova=1",
-              "posicion": "4",
-              "puntos": "19"
-            },
-            {
-              "codigo_equipo": "4948558",
-              "nombre": "C.D. ESCUELA BREOGAN 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014268636_breogan.png?nova=1",
               "posicion": "5",
-              "puntos": "18"
+              "puntos": "19"
             },
             {
               "codigo_equipo": "8961416",
@@ -9051,23 +9051,23 @@
               "puntos": "15"
             },
             {
-              "codigo_equipo": "2274940",
-              "nombre": "S.A.D. FUNDACION RAYO VALLECANO 'F'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg?nova=1",
-              "posicion": "10",
-              "puntos": "14"
-            },
-            {
               "codigo_equipo": "10652103",
               "nombre": "E.D. MORATALAZ 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png?nova=1",
-              "posicion": "11",
+              "posicion": "10",
               "puntos": "12"
             },
             {
               "codigo_equipo": "2713253",
               "nombre": "S.A.D. A.D.C. PARQUE SURESTE 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg?nova=1",
+              "posicion": "11",
+              "puntos": "11"
+            },
+            {
+              "codigo_equipo": "2274940",
+              "nombre": "S.A.D. FUNDACION RAYO VALLECANO 'F'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg?nova=1",
               "posicion": "12",
               "puntos": "11"
             },
@@ -9156,32 +9156,32 @@
               "puntos": "17"
             },
             {
+              "codigo_equipo": "2729968",
+              "nombre": "C.D. SANTA EUGENIA 1976 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000465_12168-santa eugenia.jpg?nova=1",
+              "posicion": "8",
+              "puntos": "15"
+            },
+            {
               "codigo_equipo": "10662443",
               "nombre": "C.D.E. DE FUTBOL INTER VICTORIA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267525_INTER_VICTORIA.png?nova=1",
-              "posicion": "8",
+              "posicion": "9",
               "puntos": "15"
             },
             {
               "codigo_equipo": "6791286",
               "nombre": "C.D. SANTIAGO APOSTOL VILLAVERDE 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014266013_cd_santiago_apostol.jpg?nova=1",
-              "posicion": "9",
+              "posicion": "10",
               "puntos": "14"
             },
             {
               "codigo_equipo": "1101",
               "nombre": "ESC. FUT. A.V. LA CHIMENEA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000086011_1966_EF_AV_LA_CHIMENEA.JPG?nova=1",
-              "posicion": "10",
-              "puntos": "13"
-            },
-            {
-              "codigo_equipo": "2729968",
-              "nombre": "C.D. SANTA EUGENIA 1976 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000465_12168-santa eugenia.jpg?nova=1",
               "posicion": "11",
-              "puntos": "12"
+              "puntos": "13"
             },
             {
               "codigo_equipo": "1690",
@@ -9842,25 +9842,25 @@
               "puntos": "22"
             },
             {
+              "codigo_equipo": "3997499",
+              "nombre": "C.D. ALZOLA-HALCONES 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg?nova=1",
+              "posicion": "4",
+              "puntos": "22"
+            },
+            {
               "codigo_equipo": "8964453",
               "nombre": "C.D. NUEVO PUERTA BONITA DE CARABANCHEL 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267414_NUEVO_PUERTA_BONITA.png?nova=1",
-              "posicion": "4",
+              "posicion": "5",
               "puntos": "21"
             },
             {
               "codigo_equipo": "3086",
               "nombre": "ESCUELA FUTBOL MADRID SUR 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258336_madrid_sur.png?nova=1",
-              "posicion": "5",
-              "puntos": "21"
-            },
-            {
-              "codigo_equipo": "3997499",
-              "nombre": "C.D. ALZOLA-HALCONES 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg?nova=1",
               "posicion": "6",
-              "puntos": "19"
+              "puntos": "21"
             },
             {
               "codigo_equipo": "300239",
@@ -10579,7 +10579,7 @@
             {
               "codigo_equipo": "466607",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "5",
               "puntos": "12"
             },
@@ -10712,7 +10712,7 @@
             {
               "codigo_equipo": "26719230",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "10",
               "puntos": "4"
             },
@@ -11363,7 +11363,7 @@
             {
               "codigo_equipo": "334126",
               "nombre": "CLUB SAN JOSE DEL PARQUE 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012252347_escudo_nuevo_del_club.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png?nova=1",
               "posicion": "5",
               "puntos": "16"
             },
@@ -11463,7 +11463,7 @@
               "nombre": "CDE ARGENTINO DE FUTBOL 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011916580_descarga.jpg?nova=1",
               "posicion": "5",
-              "puntos": "12"
+              "puntos": "13"
             },
             {
               "codigo_equipo": "846514",
@@ -11473,16 +11473,16 @@
               "puntos": "12"
             },
             {
-              "codigo_equipo": "8961053",
-              "nombre": "GREDOS SAN DIEGO-ALCALA 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012174389_gsd_deportes_color_v.png?nova=1",
-              "posicion": "7",
-              "puntos": "9"
-            },
-            {
               "codigo_equipo": "21394805",
               "nombre": "C.D. DYS SPORTS 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267444_DYS_SPORT.png?nova=1",
+              "posicion": "7",
+              "puntos": "10"
+            },
+            {
+              "codigo_equipo": "8961053",
+              "nombre": "GREDOS SAN DIEGO-ALCALA 'D'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012174389_gsd_deportes_color_v.png?nova=1",
               "posicion": "8",
               "puntos": "9"
             },
@@ -12520,7 +12520,7 @@
               "nombre": "ASOCIACION CULTURAL Y DEPORTIVA FATIMA 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000055408_Escudos_Fatima.jpg?nova=1",
               "posicion": "1",
-              "puntos": "21"
+              "puntos": "22"
             },
             {
               "codigo_equipo": "334158",
@@ -12534,7 +12534,7 @@
               "nombre": "C.F. MADRID RIO - ARGANZUELA 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014266052_MR.png?nova=1",
               "posicion": "3",
-              "puntos": "18"
+              "puntos": "19"
             },
             {
               "codigo_equipo": "2160",
@@ -13223,37 +13223,37 @@
               "puntos": "17"
             },
             {
-              "codigo_equipo": "1895",
-              "nombre": "A.D.C. BRUNETE 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011877017_ESCUDO_BRUNETEJPG1.jpg?nova=1",
-              "posicion": "2",
-              "puntos": "15"
-            },
-            {
               "codigo_equipo": "26750284",
               "nombre": "CDE TECHNITEAM MOSTOLES 'F'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014276329_Escudo_TECHNITEAM.png?nova=1",
-              "posicion": "3",
-              "puntos": "15"
+              "posicion": "2",
+              "puntos": "16"
             },
             {
               "codigo_equipo": "3374691",
               "nombre": "E.F. CIUDAD DE GETAFE 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011874799_CDG_ESCUDO_RGB_02.png?nova=1",
+              "posicion": "3",
+              "puntos": "15"
+            },
+            {
+              "codigo_equipo": "1895",
+              "nombre": "A.D.C. BRUNETE 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011877017_ESCUDO_BRUNETEJPG1.jpg?nova=1",
               "posicion": "4",
+              "puntos": "15"
+            },
+            {
+              "codigo_equipo": "2616",
+              "nombre": "A.D. JUVENTUD CANARIO 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010993066_2340escudog.png?nova=1",
+              "posicion": "5",
               "puntos": "14"
             },
             {
               "codigo_equipo": "13548031",
               "nombre": "FEPE GETAFE III 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010884819_escudo_definitivo_fepe_escudo_21_JULIO.jpg?nova=1",
-              "posicion": "5",
-              "puntos": "14"
-            },
-            {
-              "codigo_equipo": "2616",
-              "nombre": "A.D. JUVENTUD CANARIO 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010993066_2340escudog.png?nova=1",
               "posicion": "6",
               "puntos": "14"
             },
@@ -14112,30 +14112,30 @@
               "puntos": "14"
             },
             {
-              "codigo_equipo": "1031073",
-              "nombre": "C.D. VILLAMANTA 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011118243_Escudo_Club_Deportivo_Villamanta.png?nova=1",
-              "posicion": "2",
-              "puntos": "12"
-            },
-            {
               "codigo_equipo": "1584",
               "nombre": "C.D. SEVILLA LA NUEVA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000639_3554-sevilla la nueva.jpg?nova=1",
+              "posicion": "2",
+              "puntos": "13"
+            },
+            {
+              "codigo_equipo": "1031073",
+              "nombre": "C.D. VILLAMANTA 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011118243_Escudo_Club_Deportivo_Villamanta.png?nova=1",
               "posicion": "3",
+              "puntos": "12"
+            },
+            {
+              "codigo_equipo": "1072827",
+              "nombre": "ATLETICO VALDEIGLESIAS 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012140789_Escudo_At._Valdeiglesias__1_.png?nova=1",
+              "posicion": "4",
               "puntos": "10"
             },
             {
               "codigo_equipo": "24024012",
               "nombre": "C.D.A. NAVALCARNERO 'G'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000055585_ESCUDO_NAVAL.jpg?nova=1",
-              "posicion": "4",
-              "puntos": "10"
-            },
-            {
-              "codigo_equipo": "1072827",
-              "nombre": "ATLETICO VALDEIGLESIAS 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012140789_Escudo_At._Valdeiglesias__1_.png?nova=1",
               "posicion": "5",
               "puntos": "10"
             },
@@ -14294,18 +14294,18 @@
           "delegacion": "CENTRAL R.F.F.M.",
           "equipos": [
             {
-              "codigo_equipo": "26",
-              "nombre": "CLUB ATLETICO DE MADRID S.A.D. 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345663_XtrpSffKkn_ESCUDO_ATM_24_WEB2.png?nova=1",
-              "posicion": "1",
-              "puntos": "31"
-            },
-            {
               "codigo_equipo": "9",
               "nombre": "REAL MADRID C.F. 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011704853_REAL_MADRID.PNG?nova=1",
+              "posicion": "1",
+              "puntos": "33"
+            },
+            {
+              "codigo_equipo": "26",
+              "nombre": "CLUB ATLETICO DE MADRID S.A.D. 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014345663_XtrpSffKkn_ESCUDO_ATM_24_WEB2.png?nova=1",
               "posicion": "2",
-              "puntos": "30"
+              "puntos": "31"
             },
             {
               "codigo_equipo": "64",
@@ -14424,7 +14424,7 @@
               "nombre": "REAL MADRID C.F. 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011704853_REAL_MADRID.PNG?nova=1",
               "posicion": "1",
-              "puntos": "30"
+              "puntos": "33"
             },
             {
               "codigo_equipo": "300551",
@@ -16219,25 +16219,25 @@
               "puntos": "25"
             },
             {
-              "codigo_equipo": "2597",
-              "nombre": "C.F. SAN AGUSTIN DE GUADALIX 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258247_CF_San_Agust_n_del_Guadalix.png?nova=1",
+              "codigo_equipo": "2304",
+              "nombre": "RECREATIVO SOTO DEL REAL C.F. 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "2",
               "puntos": "25"
             },
             {
-              "codigo_equipo": "2304",
-              "nombre": "RECREATIVO SOTO DEL REAL C.F. 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "codigo_equipo": "2597",
+              "nombre": "C.F. SAN AGUSTIN DE GUADALIX 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258247_CF_San_Agust_n_del_Guadalix.png?nova=1",
               "posicion": "3",
-              "puntos": "24"
+              "puntos": "25"
             },
             {
               "codigo_equipo": "3389285",
               "nombre": "A.D. COLMENAR VIEJO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011615318_ESCUDO_ADCV.png?nova=1",
               "posicion": "4",
-              "puntos": "24"
+              "puntos": "25"
             },
             {
               "codigo_equipo": "15736402",
@@ -16247,25 +16247,25 @@
               "puntos": "19"
             },
             {
+              "codigo_equipo": "17151705",
+              "nombre": "CDB SEK-CIUDALCAMPO 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267657_CIUDADLCAMPO.png?nova=1",
+              "posicion": "6",
+              "puntos": "18"
+            },
+            {
               "codigo_equipo": "2036",
               "nombre": "C.D. FUTBOL TRES CANTOS 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012158828_Escudo_Tres_Cantos_CDF.png?nova=1",
-              "posicion": "6",
+              "posicion": "7",
               "puntos": "18"
             },
             {
               "codigo_equipo": "1317",
               "nombre": "JUVENTUD SANSE 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011038704_LOGO_PEQUEN_O__JS.jpg?nova=1",
-              "posicion": "7",
-              "puntos": "16"
-            },
-            {
-              "codigo_equipo": "17151705",
-              "nombre": "CDB SEK-CIUDALCAMPO 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267657_CIUDADLCAMPO.png?nova=1",
               "posicion": "8",
-              "puntos": "15"
+              "puntos": "16"
             },
             {
               "codigo_equipo": "779299",
@@ -16457,46 +16457,46 @@
               "puntos": "26"
             },
             {
-              "codigo_equipo": "8972480",
-              "nombre": "A.D. TORREJON C.F. 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png?nova=1",
+              "codigo_equipo": "12377346",
+              "nombre": "S.A.D. COLEGIO SAN GABRIEL 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267598_san_gabriel.png?nova=1",
               "posicion": "2",
               "puntos": "22"
             },
             {
-              "codigo_equipo": "12377346",
-              "nombre": "S.A.D. COLEGIO SAN GABRIEL 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267598_san_gabriel.png?nova=1",
+              "codigo_equipo": "8972480",
+              "nombre": "A.D. TORREJON C.F. 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png?nova=1",
               "posicion": "3",
+              "puntos": "22"
+            },
+            {
+              "codigo_equipo": "19246662",
+              "nombre": "LOS SANTOS DE LA HUMOSA C.F. 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012101957_Nuevo_escudo_Los_Santos_C.F.__2_.png?nova=1",
+              "posicion": "4",
               "puntos": "22"
             },
             {
               "codigo_equipo": "126",
               "nombre": "C.D. SAN FERNANDO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012187001_1016_C.D._San_Fernando_2026_2027_Federacion.png?nova=1",
-              "posicion": "4",
+              "posicion": "5",
               "puntos": "20"
             },
             {
               "codigo_equipo": "79",
               "nombre": "R.S.D. ALCALA S.A.D. 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000103781_escudo_rsda_nuevo.jpg?nova=1",
-              "posicion": "5",
+              "posicion": "6",
               "puntos": "20"
             },
             {
               "codigo_equipo": "846630",
               "nombre": "ATLETICO LA GARENA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000049097_ESCUDO atletico la garena.jpg?nova=1",
-              "posicion": "6",
-              "puntos": "20"
-            },
-            {
-              "codigo_equipo": "19246662",
-              "nombre": "LOS SANTOS DE LA HUMOSA C.F. 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012101957_Nuevo_escudo_Los_Santos_C.F.__2_.png?nova=1",
               "posicion": "7",
-              "puntos": "19"
+              "puntos": "20"
             },
             {
               "codigo_equipo": "466748",
@@ -16737,30 +16737,30 @@
               "puntos": "16"
             },
             {
+              "codigo_equipo": "1031773",
+              "nombre": "A.D. OÑA SANCHINARRO 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011068128_LogoO_av.1.png?nova=1",
+              "posicion": "8",
+              "puntos": "15"
+            },
+            {
               "codigo_equipo": "12234712",
               "nombre": "C.D. RUPE SAHAGUN 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011030432_rupe.jpg?nova=1",
-              "posicion": "8",
+              "posicion": "9",
               "puntos": "14"
             },
             {
               "codigo_equipo": "3360008",
               "nombre": "C.D. CHAMARTIN VERGARA - ALCOBENDAS 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011170683_2022_05_09_Logo_CHV995.jpeg?nova=1",
-              "posicion": "9",
+              "posicion": "10",
               "puntos": "14"
             },
             {
               "codigo_equipo": "402",
               "nombre": "S.A.D. FUNDACIÓN C.D. RECUERDO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000445_1067-recuerdo.jpg?nova=1",
-              "posicion": "10",
-              "puntos": "12"
-            },
-            {
-              "codigo_equipo": "1031773",
-              "nombre": "A.D. OÑA SANCHINARRO 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011068128_LogoO_av.1.png?nova=1",
               "posicion": "11",
               "puntos": "12"
             },
@@ -16774,7 +16774,7 @@
             {
               "codigo_equipo": "1968",
               "nombre": "CLUB SAN JOSE DEL PARQUE 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012252347_escudo_nuevo_del_club.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png?nova=1",
               "posicion": "13",
               "puntos": "10"
             },
@@ -16811,7 +16811,7 @@
               "nombre": "C.D. SAMPER - MADRID CITY COSLADA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011147840_logo_samper.png?nova=1",
               "posicion": "1",
-              "puntos": "27"
+              "puntos": "30"
             },
             {
               "codigo_equipo": "5794744",
@@ -16867,12 +16867,12 @@
               "nombre": "C.D. NEWMAN 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012126114_escudo.jpeg?nova=1",
               "posicion": "9",
-              "puntos": "11"
+              "puntos": "12"
             },
             {
               "codigo_equipo": "466741",
               "nombre": "CLUB SAN JOSE DEL PARQUE 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012252347_escudo_nuevo_del_club.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png?nova=1",
               "posicion": "10",
               "puntos": "10"
             },
@@ -16888,7 +16888,7 @@
               "nombre": "C.D. VICALVARO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011122324_FONDO_BLANCO.png?nova=1",
               "posicion": "12",
-              "puntos": "8"
+              "puntos": "9"
             },
             {
               "codigo_equipo": "3359947",
@@ -17045,39 +17045,39 @@
           "delegacion": "CENTRAL R.F.F.M.",
           "equipos": [
             {
+              "codigo_equipo": "744",
+              "nombre": "C.D. SANTA EUGENIA 1976 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000465_12168-santa eugenia.jpg?nova=1",
+              "posicion": "1",
+              "puntos": "23"
+            },
+            {
               "codigo_equipo": "528",
               "nombre": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011039719_escudo_aguilas___calidad.jpg?nova=1",
-              "posicion": "1",
+              "posicion": "2",
               "puntos": "23"
             },
             {
               "codigo_equipo": "238",
               "nombre": "VALLECAS C.F. 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011869145_vallecas_escudo__1_.png?nova=1",
-              "posicion": "2",
+              "posicion": "3",
               "puntos": "22"
             },
             {
               "codigo_equipo": "2059",
               "nombre": "CENTRO DEPORTIVO VALLECAS 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010933940_CDV.jpg?nova=1",
-              "posicion": "3",
+              "posicion": "4",
               "puntos": "22"
             },
             {
               "codigo_equipo": "7620493",
               "nombre": "MADRID C.F. FEMENINO 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011945641_2_MADRID_CFF.png?nova=1",
-              "posicion": "4",
-              "puntos": "21"
-            },
-            {
-              "codigo_equipo": "744",
-              "nombre": "C.D. SANTA EUGENIA 1976 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000465_12168-santa eugenia.jpg?nova=1",
               "posicion": "5",
-              "puntos": "20"
+              "puntos": "21"
             },
             {
               "codigo_equipo": "17152605",
@@ -17122,25 +17122,25 @@
               "puntos": "10"
             },
             {
+              "codigo_equipo": "1557",
+              "nombre": "C.D. TAJAMAR 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010921189_3528_TAJAMAR.jpg?nova=1",
+              "posicion": "12",
+              "puntos": "10"
+            },
+            {
               "codigo_equipo": "21430546",
               "nombre": "C.D. ASOC RETIRO SUR 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010963772_5146_asoc.retiro_sur.jpg?nova=1",
-              "posicion": "12",
+              "posicion": "13",
               "puntos": "9"
             },
             {
               "codigo_equipo": "24017671",
               "nombre": "S.A.D. STELLA MARIS LA GAVIA - COLLEGE 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014277134_LOGO_SMLG___OK__1_.png?nova=1",
-              "posicion": "13",
-              "puntos": "9"
-            },
-            {
-              "codigo_equipo": "1557",
-              "nombre": "C.D. TAJAMAR 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010921189_3528_TAJAMAR.jpg?nova=1",
               "posicion": "14",
-              "puntos": "7"
+              "puntos": "9"
             },
             {
               "codigo_equipo": "334218",
@@ -17171,16 +17171,16 @@
               "puntos": "30"
             },
             {
-              "codigo_equipo": "3346544",
-              "nombre": "C.D. NUEVO BOADILLA 'E'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014265980_nuevo_boadilla.png?nova=1",
-              "posicion": "2",
-              "puntos": "25"
-            },
-            {
               "codigo_equipo": "4056415",
               "nombre": "C.D. BETIS SAN ISIDRO 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258082_Betis_San_Isidro_escudo.png?nova=1",
+              "posicion": "2",
+              "puntos": "28"
+            },
+            {
+              "codigo_equipo": "3346544",
+              "nombre": "C.D. NUEVO BOADILLA 'E'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014265980_nuevo_boadilla.png?nova=1",
               "posicion": "3",
               "puntos": "25"
             },
@@ -17647,9 +17647,9 @@
               "puntos": "24"
             },
             {
-              "codigo_equipo": "1723",
-              "nombre": "C.D. ARROYO 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011099598_clubdeportivoarroyonuevo.png?nova=1",
+              "codigo_equipo": "17138003",
+              "nombre": "C.D. LIBERTAD ALCORCON 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000077839_escudo_150x150.jpg?nova=1",
               "posicion": "3",
               "puntos": "22"
             },
@@ -17661,11 +17661,11 @@
               "puntos": "22"
             },
             {
-              "codigo_equipo": "17138003",
-              "nombre": "C.D. LIBERTAD ALCORCON 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000077839_escudo_150x150.jpg?nova=1",
+              "codigo_equipo": "1723",
+              "nombre": "C.D. ARROYO 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011099598_clubdeportivoarroyonuevo.png?nova=1",
               "posicion": "5",
-              "puntos": "21"
+              "puntos": "22"
             },
             {
               "codigo_equipo": "15283926",
@@ -17724,18 +17724,18 @@
               "puntos": "10"
             },
             {
-              "codigo_equipo": "300317",
-              "nombre": "C.D. MUNICIPAL ARROYOMOLINOS 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000001014_4484_CF_CMD_Arroyomolinos.jpg?nova=1",
+              "codigo_equipo": "10666581",
+              "nombre": "U.D. MOSTOLES BALOMPIE 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011892765_escudo_UDMB.jfif?nova=1",
               "posicion": "14",
               "puntos": "4"
             },
             {
-              "codigo_equipo": "10666581",
-              "nombre": "U.D. MOSTOLES BALOMPIE 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011892765_escudo_UDMB.jfif?nova=1",
+              "codigo_equipo": "300317",
+              "nombre": "C.D. MUNICIPAL ARROYOMOLINOS 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000001014_4484_CF_CMD_Arroyomolinos.jpg?nova=1",
               "posicion": "15",
-              "puntos": "3"
+              "puntos": "4"
             },
             {
               "codigo_equipo": "1031105",
@@ -18018,18 +18018,18 @@
               "puntos": "12"
             },
             {
-              "codigo_equipo": "11557328",
-              "nombre": "C.F. COLLADO VILLALBA 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011813686_ESCUDOCFV_NUEVO_VER_3.jpg?nova=1",
+              "codigo_equipo": "6816917",
+              "nombre": "C.D. BECERRIL DE LA SIERRA 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011865854_logo_CDE_Becerril_de_la_Sierra.PNG?nova=1",
               "posicion": "5",
               "puntos": "10"
             },
             {
-              "codigo_equipo": "6816917",
-              "nombre": "C.D. BECERRIL DE LA SIERRA 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011865854_logo_CDE_Becerril_de_la_Sierra.PNG?nova=1",
+              "codigo_equipo": "11557328",
+              "nombre": "C.F. COLLADO VILLALBA 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011813686_ESCUDOCFV_NUEVO_VER_3.jpg?nova=1",
               "posicion": "6",
-              "puntos": "7"
+              "puntos": "10"
             },
             {
               "codigo_equipo": "6820819",
@@ -18202,7 +18202,7 @@
             {
               "codigo_equipo": "10654963",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "4",
               "puntos": "10"
             },
@@ -18361,46 +18361,46 @@
               "puntos": "21"
             },
             {
-              "codigo_equipo": "15280468",
-              "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'G'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011732556_IMG_20240719_WA0028.jpg?nova=1",
+              "codigo_equipo": "2345327",
+              "nombre": "LA MORALEJA C.F. 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000083591_4879_CD_MORALEJA_CF.JPG?nova=1",
               "posicion": "2",
               "puntos": "18"
             },
             {
-              "codigo_equipo": "2345327",
-              "nombre": "LA MORALEJA C.F. 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000083591_4879_CD_MORALEJA_CF.JPG?nova=1",
+              "codigo_equipo": "8956298",
+              "nombre": "C.D.E. ACADEMIA DE FUTBOL ALCOBENDAS 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011013437_logo_25_aniversario_peque_o.png?nova=1",
               "posicion": "3",
+              "puntos": "18"
+            },
+            {
+              "codigo_equipo": "15280468",
+              "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'G'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011732556_IMG_20240719_WA0028.jpg?nova=1",
+              "posicion": "4",
               "puntos": "18"
             },
             {
               "codigo_equipo": "846632",
               "nombre": "C.D. ALDOVEA 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000933_4338_Aldovea.jpg?nova=1",
-              "posicion": "4",
-              "puntos": "16"
-            },
-            {
-              "codigo_equipo": "10649810",
-              "nombre": "A.C.R. ATLETICO ALCOBENDAS 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258037_ESC_A.C.R._ATL_TICO_ALCOBENDAS.png?nova=1",
               "posicion": "5",
-              "puntos": "15"
-            },
-            {
-              "codigo_equipo": "8956298",
-              "nombre": "C.D.E. ACADEMIA DE FUTBOL ALCOBENDAS 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011013437_logo_25_aniversario_peque_o.png?nova=1",
-              "posicion": "6",
-              "puntos": "15"
+              "puntos": "16"
             },
             {
               "codigo_equipo": "12232143",
               "nombre": "C.D. ENJOY FOOTBALL 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014276345_enjoy.png?nova=1",
+              "posicion": "6",
+              "puntos": "15"
+            },
+            {
+              "codigo_equipo": "10649810",
+              "nombre": "A.C.R. ATLETICO ALCOBENDAS 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258037_ESC_A.C.R._ATL_TICO_ALCOBENDAS.png?nova=1",
               "posicion": "7",
-              "puntos": "12"
+              "puntos": "15"
             },
             {
               "codigo_equipo": "10662762",
@@ -19089,25 +19089,25 @@
               "puntos": "18"
             },
             {
+              "codigo_equipo": "300305",
+              "nombre": "UNION DEPORTIVA LA POVEDA 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010913564_logo_poveda.jpg?nova=1",
+              "posicion": "6",
+              "puntos": "15"
+            },
+            {
               "codigo_equipo": "14096746",
               "nombre": "C.D. UNION DEPORTIVA VILLAR DEL OLMO 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267588_VILLAR_DEL_OLMO.png?nova=1",
-              "posicion": "6",
+              "posicion": "7",
               "puntos": "15"
             },
             {
               "codigo_equipo": "3357884",
               "nombre": "A.D. LA MECA DE RIVAS 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000712_4160-la meca de rivas.jpg?nova=1",
-              "posicion": "7",
-              "puntos": "14"
-            },
-            {
-              "codigo_equipo": "300305",
-              "nombre": "UNION DEPORTIVA LA POVEDA 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010913564_logo_poveda.jpg?nova=1",
               "posicion": "8",
-              "puntos": "12"
+              "puntos": "14"
             },
             {
               "codigo_equipo": "1196",
@@ -19504,7 +19504,7 @@
             {
               "codigo_equipo": "26719231",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "11",
               "puntos": "3"
             },
@@ -20279,18 +20279,18 @@
               "puntos": "8"
             },
             {
-              "codigo_equipo": "529",
-              "nombre": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011039719_escudo_aguilas___calidad.jpg?nova=1",
+              "codigo_equipo": "24012050",
+              "nombre": "C.D. SANTA EUGENIA 1976 'D'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000465_12168-santa eugenia.jpg?nova=1",
               "posicion": "10",
               "puntos": "6"
             },
             {
-              "codigo_equipo": "24012050",
-              "nombre": "C.D. SANTA EUGENIA 1976 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000465_12168-santa eugenia.jpg?nova=1",
+              "codigo_equipo": "529",
+              "nombre": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011039719_escudo_aguilas___calidad.jpg?nova=1",
               "posicion": "11",
-              "puntos": "3"
+              "puntos": "6"
             },
             {
               "codigo_equipo": "847057",
@@ -20342,18 +20342,18 @@
               "puntos": "16"
             },
             {
-              "codigo_equipo": "366901",
-              "nombre": "C.D. VICALVARO 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011122324_FONDO_BLANCO.png?nova=1",
+              "codigo_equipo": "9884272",
+              "nombre": "PERISO CLUB DE FUTBOL 'D'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258014_periso.png?nova=1",
               "posicion": "5",
               "puntos": "15"
             },
             {
-              "codigo_equipo": "9884272",
-              "nombre": "PERISO CLUB DE FUTBOL 'D'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258014_periso.png?nova=1",
+              "codigo_equipo": "366901",
+              "nombre": "C.D. VICALVARO 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011122324_FONDO_BLANCO.png?nova=1",
               "posicion": "6",
-              "puntos": "12"
+              "puntos": "15"
             },
             {
               "codigo_equipo": "27703571",
@@ -20610,7 +20610,7 @@
             {
               "codigo_equipo": "24017547",
               "nombre": "RECREATIVO SOTO DEL REAL C.F. 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258204_soto_del_real.png?nova=1",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014351010_ESCUDO_RSR.jpg?nova=1",
               "posicion": "14",
               "puntos": "0"
             }
@@ -20937,32 +20937,32 @@
               "puntos": "15"
             },
             {
+              "codigo_equipo": "8961535",
+              "nombre": "C.D. SPORTING LAGUNA 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014266073_SPORTING_LAGUNA.png?nova=1",
+              "posicion": "4",
+              "puntos": "13"
+            },
+            {
               "codigo_equipo": "6818316",
               "nombre": "AGRUPACION C.D. LUCERO LINCES 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000089907_Lucero-Linces.JPG?nova=1",
-              "posicion": "4",
+              "posicion": "5",
               "puntos": "13"
             },
             {
               "codigo_equipo": "8961450",
               "nombre": "C.D. MADRID SUR LATINA 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011747530_IMG_2764.png?nova=1",
-              "posicion": "5",
+              "posicion": "6",
               "puntos": "12"
             },
             {
               "codigo_equipo": "334280",
               "nombre": "ESC.MUN.FUT. ALUCHE 'C'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000047865_3583 EMF ALUCHE.jpg?nova=1",
-              "posicion": "6",
-              "puntos": "12"
-            },
-            {
-              "codigo_equipo": "8961535",
-              "nombre": "C.D. SPORTING LAGUNA 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014266073_SPORTING_LAGUNA.png?nova=1",
               "posicion": "7",
-              "puntos": "10"
+              "puntos": "12"
             },
             {
               "codigo_equipo": "4939934",
@@ -21119,18 +21119,18 @@
               "puntos": "18"
             },
             {
-              "codigo_equipo": "10650369",
-              "nombre": "C.D. ALZOLA-HALCONES 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg?nova=1",
-              "posicion": "3",
-              "puntos": "15"
-            },
-            {
               "codigo_equipo": "334236",
               "nombre": "C.D. SAN CRISTOBAL DE LOS ANGELES 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000580_3275-san cristobal.jpg?nova=1",
+              "posicion": "3",
+              "puntos": "16"
+            },
+            {
+              "codigo_equipo": "10650369",
+              "nombre": "C.D. ALZOLA-HALCONES 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg?nova=1",
               "posicion": "4",
-              "puntos": "13"
+              "puntos": "15"
             },
             {
               "codigo_equipo": "952",
@@ -21448,18 +21448,18 @@
               "puntos": "13"
             },
             {
-              "codigo_equipo": "17149813",
-              "nombre": "C.D. DUX INTERNACIONAL DE MADRID FOOTBALL ACADEMY VILLAVICIOSA DE ODON 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011620384_Logo_escudo.jpeg?nova=1",
-              "posicion": "8",
-              "puntos": "9"
-            },
-            {
               "codigo_equipo": "9946825",
               "nombre": "C.F. POZUELO DE ALARCON 'E'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258063_Escudo_CF_Pozuelo.png?nova=1",
+              "posicion": "8",
+              "puntos": "11"
+            },
+            {
+              "codigo_equipo": "17149813",
+              "nombre": "C.D. DUX INTERNACIONAL DE MADRID FOOTBALL ACADEMY VILLAVICIOSA DE ODON 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011620384_Logo_escudo.jpeg?nova=1",
               "posicion": "9",
-              "puntos": "8"
+              "puntos": "9"
             },
             {
               "codigo_equipo": "4933649",
@@ -22022,32 +22022,32 @@
               "puntos": "16"
             },
             {
+              "codigo_equipo": "13557050",
+              "nombre": "A.D. VILLAVICIOSA DE ODON 'E'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011736589_logo_actualizado.png?nova=1",
+              "posicion": "4",
+              "puntos": "15"
+            },
+            {
               "codigo_equipo": "304423",
               "nombre": "C.D. ARROYO 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011099598_clubdeportivoarroyonuevo.png?nova=1",
-              "posicion": "4",
+              "posicion": "5",
               "puntos": "15"
             },
             {
               "codigo_equipo": "10658238",
               "nombre": "CLUB POLID. PARLA ESCUELA - FAIR PLAY 'G'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011107723_escudo_rffm.jpg?nova=1",
-              "posicion": "5",
+              "posicion": "6",
               "puntos": "13"
             },
             {
               "codigo_equipo": "680357",
               "nombre": "A.D.C. BRUNETE 'B'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011877017_ESCUDO_BRUNETEJPG1.jpg?nova=1",
-              "posicion": "6",
-              "puntos": "13"
-            },
-            {
-              "codigo_equipo": "13557050",
-              "nombre": "A.D. VILLAVICIOSA DE ODON 'E'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011736589_logo_actualizado.png?nova=1",
               "posicion": "7",
-              "puntos": "12"
+              "puntos": "13"
             },
             {
               "codigo_equipo": "4945057",
@@ -22309,30 +22309,30 @@
               "puntos": "18"
             },
             {
-              "codigo_equipo": "3907918",
-              "nombre": "REAL ARANJUEZ C.F. 'C'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011872721_escudo_raranjuez.jpg?nova=1",
+              "codigo_equipo": "13614237",
+              "nombre": "ESCUELA DE FUTBOL SAN MARTIN DE LA VEGA 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012172834_ESCUDO_SAN_MARTIN.png?nova=1",
               "posicion": "4",
               "puntos": "15"
             },
             {
-              "codigo_equipo": "13614237",
-              "nombre": "ESCUELA DE FUTBOL SAN MARTIN DE LA VEGA 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012172834_ESCUDO_SAN_MARTIN.png?nova=1",
+              "codigo_equipo": "3907918",
+              "nombre": "REAL ARANJUEZ C.F. 'C'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011872721_escudo_raranjuez.jpg?nova=1",
               "posicion": "5",
+              "puntos": "15"
+            },
+            {
+              "codigo_equipo": "4950032",
+              "nombre": "SESEÑA C.F. 'E'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000091535_Escudo_Sesena.bmp?nova=1",
+              "posicion": "6",
               "puntos": "15"
             },
             {
               "codigo_equipo": "2280600",
               "nombre": "C.D.E. CIUDAD DE PINTO 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014268594_ciudad_pinto.png?nova=1",
-              "posicion": "6",
-              "puntos": "12"
-            },
-            {
-              "codigo_equipo": "4950032",
-              "nombre": "SESEÑA C.F. 'E'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000091535_Escudo_Sesena.bmp?nova=1",
               "posicion": "7",
               "puntos": "12"
             },
@@ -22365,18 +22365,18 @@
               "puntos": "4"
             },
             {
-              "codigo_equipo": "2564",
-              "nombre": "A.D.Y C. PINTO 'A'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012228175_Captura_de_pantalla_2026_08_31_123024.png?nova=1",
+              "codigo_equipo": "466667",
+              "nombre": "ESC. DE FUT. VALDEMORO 'E'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258283_e.f._valdemoro.png?nova=1",
               "posicion": "12",
               "puntos": "0"
             },
             {
-              "codigo_equipo": "466667",
-              "nombre": "ESC. DE FUT. VALDEMORO 'E'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014258283_e.f._valdemoro.png?nova=1",
+              "codigo_equipo": "2564",
+              "nombre": "A.D.Y C. PINTO 'A'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0012228175_Captura_de_pantalla_2026_08_31_123024.png?nova=1",
               "posicion": "13",
-              "puntos": "0"
+              "puntos": "-3"
             }
           ]
         },
@@ -22533,23 +22533,23 @@
               "puntos": "10"
             },
             {
+              "codigo_equipo": "3100420",
+              "nombre": "C.D.E. AMISTAD ALCORCON 'B'",
+              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011173550_cdeamistad.png?nova=1",
+              "posicion": "8",
+              "puntos": "9"
+            },
+            {
               "codigo_equipo": "6799201",
               "nombre": "C.D. LIBERTAD ALCORCON 'D'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000077839_escudo_150x150.jpg?nova=1",
-              "posicion": "8",
+              "posicion": "9",
               "puntos": "7"
             },
             {
               "codigo_equipo": "21592506",
               "nombre": "CDE INTERSOL ALCORCON 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0014267752_INTERSOL.jpg?nova=1",
-              "posicion": "9",
-              "puntos": "6"
-            },
-            {
-              "codigo_equipo": "3100420",
-              "nombre": "C.D.E. AMISTAD ALCORCON 'B'",
-              "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0011173550_cdeamistad.png?nova=1",
               "posicion": "10",
               "puntos": "6"
             },
@@ -22691,7 +22691,7 @@
               "nombre": "C.D. NAVAS DEL REY 'A'",
               "escudo_url": "https://www.rffm.es/pnfg/pimg/Clubes/00100_0000000729_4364-navas del rey.jpg?nova=1",
               "posicion": "1",
-              "puntos": "15"
+              "puntos": "18"
             },
             {
               "codigo_equipo": "1047802",
